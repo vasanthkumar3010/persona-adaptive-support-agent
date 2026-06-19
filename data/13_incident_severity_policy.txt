@@ -1,0 +1,13 @@
+INCIDENT SEVERITY AND RESPONSE TIMES
+
+Section: Severity Levels
+Severity 1 (Critical): Complete service outage or data loss affecting multiple customers. Target initial response: 15 minutes, 24/7.
+Severity 2 (High): Major feature unavailable or significant performance degradation affecting many users. Target initial response: 1 hour during business hours, 2 hours after hours.
+Severity 3 (Medium): Minor feature issue or bug affecting a single account with a workaround available. Target initial response: 1 business day.
+Severity 4 (Low): Cosmetic issues, general questions, or feature requests. Target initial response: 2 business days.
+
+Section: Escalation Path
+Severity 1 and 2 incidents are automatically escalated to the on-call engineering team and a dedicated incident channel is opened. Severity 3 and 4 issues are handled by the standard support queue and only escalated to engineering if they are confirmed to be a product defect requiring a code fix rather than a configuration or user error.
+
+Section: Customer Communication During Incidents
+During Severity 1 or 2 incidents, status updates are posted to the public status page at least every 30 minutes until resolution. Individual customers do not need to request updates separately; doing so will simply be pointed to the status page during active incidents.
